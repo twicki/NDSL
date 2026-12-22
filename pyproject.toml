@@ -33,7 +33,7 @@ classifiers = [
 ]
 dependencies = [
   # DaCe branch to follow: https://github.com/spcl/dace/pull/2819
-  "dace @ git+https://github.com/twicki/dace.git@6f40090889f1523a84767a7a9b8f1bd653c569d4",
+  "dace @ git+https://github.com/twicki/dace.git@d67309c07e97f04efb222198e5cce79b7fab8c05",
   # Mainline (after 1.2.7) including latest fix for `@gtscritp.lazy_function()`s
   "gt4py @ git+https://github.com/twicki/gt4py.git@30fd9b783d212b5f263571b0ee6158ffba88ee43",
   "mpi4py>=4.1",
